@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biografi Iker Casillas</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Tentang Iker Casillas</h1>
+    </header>
+
+    <main>
+        <section class="profile">
+            <img src="https://akcdn.detik.net.id/customthumb/2015/07/13/75/115736_casillaskanangetty460.jpg?w=600&q=90" alt="Iker Casillas" />
+            <h2>Iker Casillas Fernández</h2>
+            <p><strong>Tanggal Lahir:</strong> 20 Mei 1981</p>
+            <p><strong>Tempat Lahir:</strong> Móstoles, Spanyol</p>
+        </section>
+
+        <section class="biography">
+            <h3>Siapakah 'San Iker'?</h3>
+            <p>
+                Iker Casillas Fernández adalah seorang mantan penjaga gawang sepak bola profesional asal Spanyol yang dianggap sebagai salah satu kiper terbaik sepanjang masa.
+                Ia memulai kariernya di Real Madrid, klub di mana ia bermain selama hampir 25 tahun, termasuk masa-masa di akademi hingga tim utama.
+                Casillas dikenal dengan refleks luar biasa, ketenangan di bawah tekanan, dan kepemimpinannya di lapangan.
+            </p>
+            <p>
+                Selama kariernya, Casillas memenangkan banyak gelar bergengsi, seperti lima gelar La Liga, dua Liga Champions UEFA, dan tiga Copa del Rey.
+                Ia juga menjadi kapten tim nasional Spanyol saat mereka menjuarai Piala Dunia FIFA 2010 dan dua Kejuaraan Eropa UEFA pada 2008 dan 2012.
+            </p>
+            <p>
+                Setelah meninggalkan Real Madrid pada 2015, Casillas bergabung dengan FC Porto di Portugal, di mana ia melanjutkan kariernya selama beberapa tahun sebelum akhirnya pensiun pada tahun 2020.
+                Di luar lapangan, Casillas aktif dalam berbagai kegiatan sosial dan sering tampil sebagai komentator sepak bola.
+            </p>
+        </section>
+
+        <section class="fun-facts">
+            <h3>Fakta Menarik</h3>
+            <button id="showFactsBtn">Tampilkan Fakta Menarik</button>
+<ul id="factsList" class="hidden">
+  <li>
+    <img src="https://cdn0-production-images-kly.akamaized.net/vaYye1YVzF3thvFmVShlDnVPwZs=/800x1066/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3199087/original/022027300_1596571017-20200805-Melihat_Kembali_Aksi_Iker_Casillas_Sebelum_Pensiun-4.jpg" alt="Clean Sheet" />
+     Iker Casillas memegang rekor clean sheet terbanyak untuk timnas Spanyol.
+  </li>
+  <li>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6dNkzPOR_PIfOINiUb9JQgbwx3R2BVq4GVkJdZ0iTKrUC27VvnS34KI_oBT2TBFmfMG9UGp4biutkoVf2MXFG0ojz5XW7F1_JmERKuNaBeTqAEX0EjA02yCvgTjWm17L7UBVvyQq6U4U/s1600/casillas+zakipedia+2.jpg" alt="Liga Champions" />
+     Dia adalah kapten termuda dalam sejarah Real Madrid yang memenangkan Liga Champions UEFA pada tahun 2000.
+  </li>
+  <li>
+    <img src="https://miro.medium.com/1*LIfz5XAWdf1sBqa0AgJhMg.jpeg" alt="Penyelamatan Penalti" />
+     Casillas pernah menyelamatkan penalti penting dalam final Liga Champions tahun 2014.
+  </li>
+  <li>
+    <img src="https://vcdn1-thethao.vnecdn.net/2013/08/21/casillas-1377056867.jpg?w=460&h=0&q=100&dpr=2&fit=crop&s=Oh0HBp3OheCEDlAS28ggSA" alt="Julukan San Iker" />
+     Dia dikenal dengan julukan "San Iker" karena penampilannya yang luar biasa sebagai penjaga gawang.
+  </li>
+  <li>
+    <img src="https://iffhs.com/images/uploads/2019/09/casillas1.jpg" alt="Penghargaan FIFA" />
+     Casillas adalah pemain sepak bola pertama yang memenangkan Ballon d'Or untuk kategori penjaga gawang (Penghargaan FIFA The Best Goalkeeper).
+  </li>
+</ul>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Muhammad Ali Nazzel Pranaja</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('showFactsBtn');
+        const factsList = document.getElementById('factsList');
+
+        btn.addEventListener('click', () => {
+            if (factsList.classList.contains('hidden')) {
+                factsList.classList.remove('hidden');
+                btn.textContent = 'Sembunyikan Fakta';
+            } else {
+                factsList.classList.add('hidden');
+                btn.textContent = 'Tampilkan Fakta Menarik';
+            }
+        });
+    </script>
+</body>
+</html>

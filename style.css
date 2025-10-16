@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #e0f7fa, #80deea);
+    color: #222;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #0288d1;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile img {
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.profile img:hover {
+    transform: scale(1.05);
+}
+
+h2 {
+    font-size: 2.4rem;
+    margin: 20px 0 10px;
+    color: #0288d1;
+}
+
+.biography h3, .fun-facts h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #0288d1;
+    padding-bottom: 8px;
+}
+
+.biography p {
+    margin-bottom: 20px;
+    font-size: 1.15rem;
+    text-align: justify;
+}
+
+.fun-facts {
+    text-align: center;
+}
+
+button {
+    background-color: #0288d1;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(2,136,209,0.6);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #015a8f;
+    box-shadow: 0 6px 15px rgba(1,90,143,0.8);
+}
+
+ul {
+    list-style-type: disc;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    padding-left: 20px;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 1rem;
+    color: #555;
+}
+ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 15px;
+}
+
+ul li img {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
